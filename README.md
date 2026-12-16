@@ -16,6 +16,7 @@ SCRAPYARD LABS is an independent, hands-on development workshop exploring practi
 | **[R.A.T.C.H.E.T.](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/RATCHET.md)** | Voice and visual interfaces for robotics | Experimental development |
 | **[xArm 1S](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/xArm-1S.md)** | Robotic arm control, repeatable motion and camera-based experiments | Bench testing |
 | **[HOMELAB](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/HOMELAB.md)** | Repurposed computing, self-hosted services and virtualization | Active experimentation |
+| **[RF & SDR RESEARCH](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/RF-SDR-RESEARCH.md)** | Custom antennas, satellite reception, experimental RF systems and spectrum analysis | Active research; multiple prototypes |
 
 ## Featured engineering
 
@@ -30,6 +31,7 @@ A proposed compact telemetry subsystem for W.R.A.I.T.H. and other remote assets.
 - Embedded systems and microcontrollers
 - Motor control, robotics and machine vision
 - Low-power wireless communications and telemetry
+- SDR, antenna engineering and RF signal analysis
 - 3D printing and mechanical prototyping
 - Linux, Windows, Python and homelab infrastructure
 
