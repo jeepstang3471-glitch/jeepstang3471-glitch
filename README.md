@@ -10,12 +10,12 @@ SCRAPYARD LABS is an independent, hands-on development workshop exploring practi
 
 | Project | Focus | Current stage |
 |---|---|---|
-| **W.R.A.I.T.H.** | Electric ground rover, dual-motor control, RC and FPV integration | Mobile prototype; field testing |
-| **SKYLINK** | Low-power status reporting and satellite telemetry for remote equipment | Concept and development-kit evaluation |
-| **DEEP WATCH** | Consolidated environmental, satellite and news monitoring dashboard | Working prototype |
-| **R.A.T.C.H.E.T.** | Voice and visual interfaces for robotics | Experimental development |
-| **xArm 1S** | Robotic arm control, repeatable motion and camera-based experiments | Bench testing |
-| **HOMELAB** | Repurposed computing, self-hosted services and virtualization | Active experimentation |
+| **[W.R.A.I.T.H.](https://github.com/jeepstang3471-glitch/WRAITH)** | Electric ground rover, dual-motor control, RC and FPV integration | Mobile prototype; field testing |
+| **[SKYLINK](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/SKYLINK.md)** | Low-power status reporting and satellite telemetry for remote equipment | Concept and development-kit evaluation |
+| **[DEEP WATCH](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/DEEP-WATCH.md)** | Consolidated environmental, satellite and news monitoring dashboard | Working prototype |
+| **[R.A.T.C.H.E.T.](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/RATCHET.md)** | Voice and visual interfaces for robotics | Experimental development |
+| **[xArm 1S](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/xArm-1S.md)** | Robotic arm control, repeatable motion and camera-based experiments | Bench testing |
+| **[HOMELAB](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/HOMELAB.md)** | Repurposed computing, self-hosted services and virtualization | Active experimentation |
 
 ## Featured engineering
 
