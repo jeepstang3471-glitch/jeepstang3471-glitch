@@ -12,7 +12,7 @@ SCRAPYARD LABS is an independent, hands-on development workshop exploring practi
 |---|---|---|
 | **[W.R.A.I.T.H.](https://github.com/jeepstang3471-glitch/WRAITH)** | Electric ground rover, dual-motor control, RC and FPV integration | Mobile prototype; field testing |
 | **[SKYLINK](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/SKYLINK.md)** | Low-power status reporting and satellite telemetry for remote equipment | Concept and development-kit evaluation |
-| **[DEEP WATCH](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/DEEP-WATCH.md)** | Consolidated environmental, satellite and news monitoring dashboard | Working prototype |
+| **[DEEP WATCH](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/DEEP-WATCH.md)** | Global situational awareness, satellite imagery, geomagnetic activity and public security reporting | **Completed / deployed — Dec 2026** |
 | **[R.A.T.C.H.E.T.](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/RATCHET.md)** | Voice and visual interfaces for robotics | Experimental development |
 | **[xArm 1S](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/xArm-1S.md)** | Robotic arm control, repeatable motion and camera-based experiments | Bench testing |
 | **[HOMELAB](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/HOMELAB.md)** | Repurposed computing, self-hosted services and virtualization | Active experimentation |
@@ -25,6 +25,9 @@ A mobile robotic platform based on reclaimed electric mobility hardware. Develop
 
 ### SKYLINK — Remote telemetry
 A proposed compact telemetry subsystem for W.R.A.I.T.H. and other remote assets. The initial goal is to transmit small status packets containing battery health, system status and GNSS-derived location. Satellite evaluation is planned, subject to compatible hardware and network access. It is not intended for real-time driving or video.
+
+### DEEP WATCH — Global situational awareness
+A completed dedicated monitoring workstation integrating animated globe-based hotspot visualization, NASA satellite and Earth-observation feeds, geomagnetic activity, strategic-risk reporting and curated defense and intelligence news. A custom OSI-inspired interface presents public-source information in a single continuous monitoring display. [Project documentation](https://github.com/jeepstang3471-glitch/jeepstang3471-glitch/blob/main/DEEP-WATCH.md).
 
 ## Engineering interests
 
